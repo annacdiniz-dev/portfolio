@@ -73,9 +73,10 @@ const translations = {
 
         "experience.nasa.date": "Novembro 2026",
         "experience.nasa.org": "1º lugar · Goiânia",
-        "experience.nasa.li1": "Desenvolvimento em equipe do Rookie Rocket, jogo educativo para o desafio Space Mission Design Game.",
-        "experience.nasa.li2": "Versão web 3D, sem instalação, e versão no Roblox, em português e inglês.",
-        "experience.nasa.li3": "Missões reais da NASA, como o Project Mercury e a Estação Espacial Internacional.",
+        "experience.nasa.li1": "Projeto em equipe: Rookie Rocket, jogo educativo sobre missões reais da NASA, criado para o desafio Space Mission Design Game.",
+        "experience.nasa.li2": "Responsável por todo o front-end da demo web 3D, que roda direto no navegador, sem instalação.",
+        "experience.nasa.li3": "Construção dos ambientes 3D, da interface e das interações do jogador com JavaScript e three.js.",
+        "experience.nasa.li4": "Planejamento e apresentação do pitch do projeto para os jurados.",
 
         "experience.seleta.org": "Equipe de Anestesia / Seleta Sistemas - 2 meses",
         "experience.seleta.li1": "Apoio ao desenvolvimento de softwares e rotinas em HTML.",
@@ -187,9 +188,10 @@ const translations = {
 
         "experience.nasa.date": "November 2026",
         "experience.nasa.org": "1st place · Goiânia",
-        "experience.nasa.li1": "Team development of Rookie Rocket, an educational game for the Space Mission Design Game challenge.",
-        "experience.nasa.li2": "3D web version, no installation needed, and a Roblox version, in Portuguese and English.",
-        "experience.nasa.li3": "Real NASA missions, such as Project Mercury and the International Space Station.",
+        "experience.nasa.li1": "Team project: Rookie Rocket, an educational game about real NASA missions, built for the Space Mission Design Game challenge.",
+        "experience.nasa.li2": "Responsible for the entire front-end of the 3D web demo, which runs right in the browser with no installation.",
+        "experience.nasa.li3": "Built the 3D environments, the interface and the player interactions with JavaScript and three.js.",
+        "experience.nasa.li4": "Planned and delivered the project pitch to the judges.",
 
         "experience.seleta.org": "Anesthesia Team / Seleta Sistemas - 2 months",
         "experience.seleta.li1": "Support in developing software and HTML routines.",
