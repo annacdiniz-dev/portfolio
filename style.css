@@ -102,22 +102,130 @@ body {
     color: var(--blue);
 }
 
+.navbar {
+    position: relative;
+}
+
+.nav-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+}
+
+/* MENU */
+
+.menu-button {
+
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(255, 255, 255, 0.03);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.menu-button:hover,
+.menu-button.open {
+    border-color: rgba(0, 217, 255, 0.4);
+}
+
+.menu-icon,
+.menu-icon::before,
+.menu-icon::after {
+
+    display: block;
+
+    width: 18px;
+    height: 2px;
+
+    border-radius: 2px;
+
+    background: white;
+
+    transition: 0.3s;
+}
+
+.menu-icon {
+    position: relative;
+}
+
+.menu-icon::before,
+.menu-icon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+}
+
+.menu-icon::before { top: -6px; }
+.menu-icon::after  { top: 6px; }
+
+.menu-button.open .menu-icon {
+    background: transparent;
+}
+
+.menu-button.open .menu-icon::before {
+    top: 0;
+    transform: rotate(45deg);
+}
+
+.menu-button.open .menu-icon::after {
+    top: 0;
+    transform: rotate(-45deg);
+}
+
 .nav-links {
 
     list-style: none;
 
-    display: flex;
+    display: none;
 
-    gap: 32px;
+    position: absolute;
+
+    top: 75px;
+    right: 0;
+
+    width: 240px;
+
+    padding: 18px 25px;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+    background: rgba(5, 8, 22, 0.97);
+
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+}
+
+.nav-links.active {
+    display: flex;
 }
 
 .nav-links a {
+
+    display: block;
+
+    padding: 10px 0;
 
     text-decoration: none;
 
     color: var(--text-secondary);
 
-    font-size: 14px;
+    font-size: 15px;
 
     transition: 0.3s;
 }
@@ -126,18 +234,77 @@ body {
     color: var(--blue);
 }
 
-.menu-button {
+/* SELETOR DE IDIOMA */
 
-    display: none;
+.lang-toggle {
 
-    background: none;
+    display: flex;
+
+    height: 34px;
+
+    border: 1px solid var(--border);
+    border-radius: 100px;
+
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.lang-option {
+
+    width: 46px;
+
     border: none;
 
-    color: white;
+    background: transparent;
 
-    font-size: 25px;
+    color: var(--text-secondary);
+
+    font-family: var(--font-main);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
 
     cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.lang-pt {
+    background: rgba(34, 197, 94, 0.06);
+}
+
+.lang-en {
+    border-left: 1px solid var(--border);
+    background: rgba(239, 68, 68, 0.06);
+}
+
+.lang-pt:hover,
+.lang-pt.active {
+
+    color: #4ade80;
+
+    background: rgba(34, 197, 94, 0.16);
+
+    box-shadow: inset 0 0 14px rgba(74, 222, 128, 0.35);
+
+    text-shadow: 0 0 8px rgba(74, 222, 128, 0.7);
+}
+
+.lang-en:hover,
+.lang-en.active {
+
+    color: #f87171;
+
+    background: rgba(239, 68, 68, 0.16);
+
+    box-shadow: inset 0 0 14px rgba(248, 113, 113, 0.35);
+
+    text-shadow: 0 0 8px rgba(248, 113, 113, 0.7);
+}
+
+.lang-option:not(.active):hover {
+    opacity: 0.75;
 }
 
 /* HERO */
@@ -689,13 +856,6 @@ body {
     font-size: 12px;
 }
 
-.project-icon {
-
-    font-size: 20px;
-
-    color: var(--blue);
-}
-
 .project-card h3 {
 
     font-family: var(--font-title);
@@ -966,32 +1126,12 @@ footer {
 }
 @media (max-width: 700px) {
 
-    .menu-button {
-        display: block;
-    }
-
     .nav-links {
-
-        display: none;
-
-        position: absolute;
-
-        top: 75px;
-        left: 0;
-
         width: 100%;
-
-        padding: 25px;
-
-        flex-direction: column;
-
-        background: rgba(5, 8, 22, 0.97);
-
-        border-bottom: 1px solid var(--border);
     }
 
-    .nav-links.active {
-        display: flex;
+    .nav-actions {
+        gap: 10px;
     }
 
     .skills-grid, .tech-grid,
@@ -1042,6 +1182,10 @@ footer {
 .timeline-content ul li::before {
     content: "▹ ";
     color: var(--purple-light);
+}
+
+.timeline-content .project-tech {
+    margin: 15px 0 0;
 }
 
 /* BALÕES FLUTUANTES — ficam nos espaços entre as seções, nunca sobre o texto */

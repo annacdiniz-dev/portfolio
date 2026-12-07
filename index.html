@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio profissional de tecnologia">
-    <title>Meu Portfólio | Tecnologia</title>
+    <meta name="description" content="Portfólio profissional de tecnologia" data-i18n-attr="content:meta.description">
+    <title data-i18n="meta.title">Meu Portfólio | Tecnologia</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -27,17 +27,32 @@
                 &lt;dev<span>.</span>&gt;
             </a>
 
-            <button class="menu-button" id="menuButton">
-                ☰
-            </button>
+            <div class="nav-actions">
+
+                <button
+                    class="menu-button"
+                    id="menuButton"
+                    aria-expanded="false"
+                    aria-controls="navLinks"
+                    aria-label="Abrir menu"
+                >
+                    <span class="menu-icon" aria-hidden="true"></span>
+                </button>
+
+                <div class="lang-toggle" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label">
+                    <button class="lang-option lang-pt active" data-lang="pt" aria-pressed="true" title="Português">PT</button>
+                    <button class="lang-option lang-en" data-lang="en" aria-pressed="false" title="English">EN</button>
+                </div>
+
+            </div>
 
             <ul class="nav-links" id="navLinks">
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#tecnologias">Tecnologias</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#experiencia">Experiência</a></li>
-                <li><a href="#contato">Contato</a></li>
+                <li><a href="#inicio" data-i18n="nav.home">Início</a></li>
+                <li><a href="#sobre" data-i18n="nav.about">Sobre</a></li>
+                <li><a href="#projetos" data-i18n="nav.projects">Projetos</a></li>
+                <li><a href="#tecnologias" data-i18n="nav.skills">Tecnologias</a></li>
+                <li><a href="#experiencia" data-i18n="nav.experience">Experiência</a></li>
+                <li><a href="#contato" data-i18n="nav.contact">Contato</a></li>
             </ul>
 
         </nav>
@@ -53,35 +68,35 @@
 
                 <span class="status">
                     <span aria-hidden="true">🏆</span>
-                    1º lugar · NASA Space Apps 2026 Goiânia
+                    <span data-i18n="hero.status">1º lugar · NASA Space Apps 2026 Goiânia</span>
                 </span>
 
-                <p class="hero-small">
+                <p class="hero-small" data-i18n="hero.greeting">
                     Olá, eu sou a
                 </p>
 
-                <h1>    
+                <h1>
                      Anna Clara Diniz Caetano
                 </h1>
 
-                <h2> 
+                <h2 data-i18n="hero.course">
                         Ciência da Computação
                 </h2>
-                    
-                    <p class="hero-description">
-                        Desenvolvimento web, hackathons e landing pages modernas são a
-                        minha área. Busco contribuir com projetos reais e crescer na área
-                        de tecnologia, sempre aprimorando minhas habilidades para entregar
-                        soluções de qualidade e com impacto social.
-                    </p>
+
+                <p class="hero-description" data-i18n="hero.description">
+                    Desenvolvimento web, hackathons e landing pages modernas são a
+                    minha área. Busco contribuir com projetos reais e crescer na área
+                    de tecnologia, sempre aprimorando minhas habilidades para entregar
+                    soluções de qualidade e com impacto social.
+                </p>
 
                 <div class="hero-buttons">
 
-                    <a href="#projetos" class="btn btn-primary">
+                    <a href="#projetos" class="btn btn-primary" data-i18n="hero.ctaProjects">
                         Ver projetos
                     </a>
 
-                    <a href="#contato" class="btn btn-secondary">
+                    <a href="#contato" class="btn btn-secondary" data-i18n="hero.ctaContact">
                         Entrar em contato
                     </a>
 
@@ -101,34 +116,30 @@
 
             <div class="section-title">
                 <span>01.</span>
-                <h2>Sobre mim</h2>
+                <h2 data-i18n="about.title">Sobre mim</h2>
             </div>
 
             <div class="about-grid">
 
                 <div class="about-text">
 
-                   <div class="about-text">
-
-                    <p>
+                    <p data-i18n="about.p1">
                         Minha formação em Ciência da Computação tem me permitido explorar
                         diferentes áreas da tecnologia, unindo os fundamentos aprendidos
                         na faculdade com experiências e projetos práticos.
                     </p>
-                    
-                    <p>
+
+                    <p data-i18n="about.p2">
                         Tenho contato com desenvolvimento web e ando desenvolvendo projetos na área,
                         buscando entender não apenas como programar, mas como diferentes
                         tecnologias se conectam para formar uma solução completa.
                     </p>
-                    
-                    <p>
+
+                    <p data-i18n="about.p3">
                         Gosto especialmente de aprender construindo: transformar uma ideia
                         em projeto, enfrentar problemas durante o desenvolvimento e descobrir
                         novas formas de solucioná-los.
                     </p>
-
-</div>
 
                 </div>
 
@@ -136,78 +147,25 @@
                 <div class="about-card">
 
                     <div>
-                        <strong>Curso</strong>
-                        <span>Ciência da Computação</span>
+                        <strong data-i18n="about.courseLabel">Curso</strong>
+                        <span data-i18n="about.courseValue">Ciência da Computação</span>
                     </div>
 
                     <div>
-                        <strong>Área</strong>
-                        <span>Tecnologia</span>
+                        <strong data-i18n="about.areaLabel">Área</strong>
+                        <span data-i18n="about.areaValue">Tecnologia</span>
                     </div>
 
                     <div>
-                        <strong>Interesses</strong>
-                        <span>Software, Web e Infraestrutura</span>
+                        <strong data-i18n="about.interestsLabel">Interesses</strong>
+                        <span data-i18n="about.interestsValue">Software, Web e Infraestrutura</span>
                     </div>
 
                     <div>
-                        <strong>Localização</strong>
-                        <span>Goiânia - GO</span>
+                        <strong data-i18n="about.locationLabel">Localização</strong>
+                        <span data-i18n="about.locationValue">Goiânia - GO</span>
                     </div>
 
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- TECNOLOGIAS -->
-
-        <section class="section container" id="tecnologias">
-
-            <span class="deco" aria-hidden="true" style="left:14%;top:12px">PHP</span>
-            <span class="deco" aria-hidden="true" style="right:7%;bottom:10px">{ }</span>
-
-            <div class="section-title">
-                <span>02.</span>
-                <h2>Tecnologias</h2>
-            </div>
-
-
-            <div class="tech-grid">
-
-                <div class="skill-card tech-group">
-                    <span class="skill-number">01</span>
-                    <h3>Front-end</h3>
-                    <p>Interfaces responsivas, landing pages e interatividade.</p>
-                    <div class="tech-chips">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-                </div>
-
-                <div class="skill-card tech-group">
-                    <span class="skill-number">02</span>
-                    <h3>Back-end e dados</h3>
-                    <p>Aplicações, automações, algoritmos e bancos de dados.</p>
-                    <div class="tech-chips">
-                        <span>Python</span>
-                        <span>PHP</span>
-                        <span>Java</span>
-                        <span>C</span>
-                        <span>SQL e SQLite</span>
-                    </div>
-                </div>
-
-                <div class="skill-card tech-group">
-                    <span class="skill-number">03</span>
-                    <h3>Ferramentas</h3>
-                    <p>Versionamento de código e organização de projetos.</p>
-                    <div class="tech-chips">
-                        <span>Git</span>
-                        <span>GitHub</span>
-                    </div>
                 </div>
 
             </div>
@@ -222,8 +180,8 @@
             <span class="deco" aria-hidden="true" style="right:14%;bottom:12px">JS</span>
 
             <div class="section-title">
-                <span>03.</span>
-                <h2>Projetos</h2>
+                <span>02.</span>
+                <h2 data-i18n="projects.title">Projetos</h2>
             </div>
 
 
@@ -232,14 +190,13 @@
                 <article class="project-card">
 
                     <div class="project-top">
-                        <span>Projeto 01</span>
-                        <span class="project-icon">↗</span>
+                        <span data-i18n="projects.p1.label">Projeto 01</span>
                     </div>
 
                     <h3>Rookie Rocket</h3>
                     <p class="project-subtitle">NASA Space Apps 2026</p>
 
-                    <p>
+                    <p data-i18n="projects.rookie.description">
                         Jogo educativo em que o jogador é um astronauta novato e
                         pilota duas missões reais da NASA, como o Project Mercury
                         e a Estação Espacial Internacional, aprendendo a ciência
@@ -257,13 +214,13 @@
                     </div>
 
                     <div class="project-links">
-                        <a href="https://github.com/annacdiniz-dev/Rookie-Rocket-demo" target="_blank" rel="noopener">
+                        <a href="https://github.com/annacdiniz-dev/Rookie-Rocket-demo" target="_blank" rel="noopener" data-i18n="projects.github">
                             Ver no GitHub →
                         </a>
-                        <a href="https://annacdiniz-dev.github.io/Rookie-Rocket-demo/" target="_blank" rel="noopener">
+                        <a href="https://annacdiniz-dev.github.io/Rookie-Rocket-demo/" target="_blank" rel="noopener" data-i18n="projects.demo">
                             Ver demo →
                         </a>
-                        <a href="https://www.roblox.com/share?code=a84324d6a84b554796b4115f8931b4ff&type=ExperienceDetails&stamp=1794753740191" target="_blank" rel="noopener">
+                        <a href="https://www.roblox.com/share?code=a84324d6a84b554796b4115f8931b4ff&type=ExperienceDetails&stamp=1794753740191" target="_blank" rel="noopener" data-i18n="projects.roblox">
                             Jogar no Roblox →
                         </a>
                     </div>
@@ -274,13 +231,12 @@
                 <article class="project-card">
 
                     <div class="project-top">
-                        <span>Projeto 02</span>
-                        <span class="project-icon">↗</span>
+                        <span data-i18n="projects.p2.label">Projeto 02</span>
                     </div>
 
-                    <h3>Site A Cantina</h3>
+                    <h3 data-i18n="projects.cantina.title">Site A Cantina</h3>
 
-                    <p>
+                    <p data-i18n="projects.cantina.description">
                         Site completo desenvolvido para uma cantina, com visual
                         moderno, navegação intuitiva e layout 100% responsivo.
                         Projeto real, publicado e em uso, criado para fortalecer
@@ -292,11 +248,11 @@
                         <span>HTML</span>
                         <span>CSS</span>
                         <span>JavaScript</span>
-                        <span>Responsivo</span>
+                        <span data-i18n="projects.cantina.responsive">Responsivo</span>
                     </div>
 
                     <div class="project-links">
-                        <a href="https://acantina-dg.netlify.app" target="_blank" rel="noopener">
+                        <a href="https://acantina-dg.netlify.app" target="_blank" rel="noopener" data-i18n="projects.liveSite">
                             Ver site no ar →
                         </a>
                     </div>
@@ -306,13 +262,12 @@
                 <article class="project-card">
 
                     <div class="project-top">
-                        <span>Projeto 03</span>
-                        <span class="project-icon">↗</span>
+                        <span data-i18n="projects.p3.label">Projeto 03</span>
                     </div>
 
                     <h3>CampusHub</h3>
 
-                    <p>
+                    <p data-i18n="projects.campushub.description">
                         Plataforma web para estudantes organizarem a vida
                         acadêmica em um só lugar: matérias com cores próprias,
                         provas e trabalhos em ordem de entrega (com os atrasados
@@ -329,39 +284,68 @@
                     </div>
 
                     <div class="project-links">
-                        <a href="https://mycampushub.pythonanywhere.com" target="_blank" rel="noopener">
+                        <a href="https://mycampushub.pythonanywhere.com" target="_blank" rel="noopener" data-i18n="projects.site">
                             Ver site →
                         </a>
-                        <a href="https://github.com/annacdiniz-dev/campushub" target="_blank" rel="noopener">
+                        <a href="https://github.com/annacdiniz-dev/campushub" target="_blank" rel="noopener" data-i18n="projects.github">
                             Ver no GitHub →
                         </a>
                     </div>
 
                 </article>
 
-                <article class="project-card">
+            </div>
 
-                    <div class="project-top">
-                        <span>Projeto 04</span>
-                        <span class="project-icon">↗</span>
+        </section>
+
+        <!-- TECNOLOGIAS -->
+
+        <section class="section container" id="tecnologias">
+
+            <span class="deco" aria-hidden="true" style="left:14%;top:12px">PHP</span>
+            <span class="deco" aria-hidden="true" style="right:7%;bottom:10px">{ }</span>
+
+            <div class="section-title">
+                <span>03.</span>
+                <h2 data-i18n="skills.title">Tecnologias</h2>
+            </div>
+
+
+            <div class="tech-grid">
+
+                <div class="skill-card tech-group">
+                    <span class="skill-number">01</span>
+                    <h3>Front-end</h3>
+                    <p data-i18n="skills.front">Interfaces responsivas, landing pages e interatividade.</p>
+                    <div class="tech-chips">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
                     </div>
+                </div>
 
-                    <h3>Projeto IoT — UFG</h3>
-
-                    <p>
-                        Projeto prático desenvolvido durante curso da UFG, envolvendo
-                        ESP32, sensores, comunicação MQTT e troca de dados entre
-                        dispositivos conectados.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>ESP32</span>
-                        <span>MQTT</span>
-                        <span>IoT</span>
-                        <span>C/C++</span>
+                <div class="skill-card tech-group">
+                    <span class="skill-number">02</span>
+                    <h3 data-i18n="skills.backTitle">Back-end e dados</h3>
+                    <p data-i18n="skills.back">Aplicações, automações, algoritmos e bancos de dados.</p>
+                    <div class="tech-chips">
+                        <span>Python</span>
+                        <span>PHP</span>
+                        <span>Java</span>
+                        <span>C</span>
+                        <span data-i18n="skills.sql">SQL e SQLite</span>
                     </div>
+                </div>
 
-                </article>
+                <div class="skill-card tech-group">
+                    <span class="skill-number">03</span>
+                    <h3 data-i18n="skills.toolsTitle">Ferramentas</h3>
+                    <p data-i18n="skills.tools">Versionamento de código e organização de projetos.</p>
+                    <div class="tech-chips">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                    </div>
+                </div>
 
             </div>
 
@@ -376,123 +360,158 @@
 
             <div class="section-title">
                 <span>04.</span>
-                <h2>Experiência</h2>
+                <h2 data-i18n="experience.title">Experiência</h2>
             </div>
 
             <div class="timeline">
 
+                <!-- Hackathon NASA -->
                 <div class="timeline-item">
 
                     <div class="timeline-dot"></div>
 
                     <div class="timeline-content">
 
-                        <span class="timeline-date">
-                            Atual
+                        <span class="timeline-date" data-i18n="experience.nasa.date">
+                            Novembro 2026
                         </span>
 
                         <h3>
+                            Hackathon NASA Space Apps Challenge 2026
+                        </h3>
+
+                        <h4 data-i18n="experience.nasa.org">
+                            1º lugar · Goiânia
+                        </h4>
+
+                        <ul>
+                            <li data-i18n="experience.nasa.li1">Desenvolvimento em equipe do Rookie Rocket, jogo educativo para o desafio Space Mission Design Game.</li>
+                            <li data-i18n="experience.nasa.li2">Versão web 3D, sem instalação, e versão no Roblox, em português e inglês.</li>
+                            <li data-i18n="experience.nasa.li3">Missões reais da NASA, como o Project Mercury e a Estação Espacial Internacional.</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <!-- Estágio TI — Seleta Sistemas -->
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-date" data-i18n="experience.current">
+                            Atual
+                        </span>
+
+                        <h3 data-i18n="experience.itIntern">
                             Estágio em TI
                         </h3>
 
-                        <h4>
+                        <h4 data-i18n="experience.seleta.org">
                             Equipe de Anestesia / Seleta Sistemas - 2 meses
                         </h4>
 
                         <ul>
-                            <li>Apoio ao desenvolvimento de softwares e rotinas em HTML.</li>
-                            <li>Instalação, configuração e atualização de sistemas.</li>
-                            <li>Administração de recursos de rede e contas de usuários.</li>
-                            <li>Identificação e resolução de problemas técnicos.</li>
-                            <li>Suporte a hardware, software, Linux e ferramentas de segurança.</li>
-                            <li>Apoio à geração de relatórios e melhoria de processos internos.</li>
+                            <li data-i18n="experience.seleta.li1">Apoio ao desenvolvimento de softwares e rotinas em HTML.</li>
+                            <li data-i18n="experience.seleta.li2">Instalação, configuração e atualização de sistemas.</li>
+                            <li data-i18n="experience.seleta.li3">Administração de recursos de rede e contas de usuários.</li>
+                            <li data-i18n="experience.seleta.li4">Identificação e resolução de problemas técnicos.</li>
+                            <li data-i18n="experience.seleta.li5">Suporte a hardware, software, Linux e ferramentas de segurança.</li>
+                            <li data-i18n="experience.seleta.li6">Apoio à geração de relatórios e melhoria de processos internos.</li>
                         </ul>
 
                     </div>
 
                 </div>
 
+                <!-- Curso IoT UFG -->
                 <div class="timeline-item">
 
                     <div class="timeline-dot"></div>
 
                     <div class="timeline-content">
 
-                        <span class="timeline-date">
+                        <span class="timeline-date" data-i18n="experience.iot.date">
+                            Maio – Junho 2026
+                        </span>
+
+                        <h3 data-i18n="experience.iot.role">
+                            Curso de Internet das Coisas (IoT)
+                        </h3>
+
+                        <h4 data-i18n="experience.iot.org">
+                            Universidade Federal de Goiás (UFG)
+                        </h4>
+
+                        <ul>
+                            <li data-i18n="experience.iot.li1">Projeto prático com ESP32 e sensores.</li>
+                            <li data-i18n="experience.iot.li2">Comunicação MQTT e troca de dados entre dispositivos conectados.</li>
+                        </ul>
+
+                        <div class="project-tech">
+                            <span>ESP32</span>
+                            <span>MQTT</span>
+                            <span>IoT</span>
+                            <span>C/C++</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Estágio Gado Pesado -->
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-date" data-i18n="experience.previous">
                             Experiência anterior
                         </span>
 
-                        <h3>
+                        <h3 data-i18n="experience.techIntern">
                             Estágio em Tecnologia
                         </h3>
 
-                        <h4>
+                        <h4 data-i18n="experience.gado.org">
                             Empresa Gado Pesado - 8 meses
                         </h4>
 
                         <ul>
-                            <li>Suporte técnico a usuários, sistemas e equipamentos.</li>
-                            <li>Configuração e testes de conectividade entre dispositivos e sistemas.</li>
-                            <li>Diagnóstico de problemas de comunicação via Bluetooth e rede.</li>
-                            <li>Apoio no desenvolvimento e manutenção de soluções tecnológicas (IA, websites e App).</li>
-                            <li>Testes de integração entre hardware e software.</li>
+                            <li data-i18n="experience.gado.li1">Suporte técnico a usuários, sistemas e equipamentos.</li>
+                            <li data-i18n="experience.gado.li2">Configuração e testes de conectividade entre dispositivos e sistemas.</li>
+                            <li data-i18n="experience.gado.li3">Diagnóstico de problemas de comunicação via Bluetooth e rede.</li>
+                            <li data-i18n="experience.gado.li4">Apoio no desenvolvimento e manutenção de soluções tecnológicas (IA, websites e App).</li>
+                            <li data-i18n="experience.gado.li5">Testes de integração entre hardware e software.</li>
                         </ul>
-
 
                     </div>
 
                 </div>
 
+                <!-- Graduação -->
                 <div class="timeline-item">
 
                     <div class="timeline-dot"></div>
 
                     <div class="timeline-content">
 
-                        <span class="timeline-date">
-                            Experiência anterior
-                        </span>
-
-                        <h3>
-                            Estágio em Tecnologia e Telemarketing
-        
-                        </h3>
-
-                        <h4>
-                            CEBRAC - 2 meses
-
-                        </h4>
-
-                        <ul>
-                            <li>Alimentação e atualização de informações no sistema escolar F10.</li>
-                            <li>Gerenciamento do WhatsApp para comunicação e disparos.</li>
-                            <li>Atendimento e suporte aos clientes.</li>
-                            <li>Apoio às rotinas tecnológicas e operacionais.</li>
-                        </ul>
-        
-                </div>
-
-            </div>
-
-                <div class="timeline-item">
-
-                    <div class="timeline-dot"></div>
-
-                    <div class="timeline-content">
-
-                        <span class="timeline-date">
+                        <span class="timeline-date" data-i18n="experience.degree.date">
                             Projetos acadêmicos
                         </span>
 
-                        <h3>
+                        <h3 data-i18n="experience.degree.role">
                             Ciência da Computação
                         </h3>
 
-                        <h4>
-                            PUC Goiás - 4º período
+                        <h4 data-i18n="experience.degree.org">
+                            PUC Goiás - 5º período
                         </h4>
 
-                        <p>
+                        <p data-i18n="experience.degree.description">
                             Desenvolvimento de projetos envolvendo
                             programação, estruturas de dados,
                             banco de dados, redes de computadores
@@ -516,15 +535,15 @@
 
             <div class="contact-card">
 
-                <span class="contact-small">
+                <span class="contact-small" data-i18n="contact.small">
                     Vamos conversar?
                 </span>
 
-                <h2>
+                <h2 data-i18n="contact.title">
                     Interessado em trabalhar comigo?
                 </h2>
 
-                <p>
+                <p data-i18n="contact.text">
                     Estou sempre aberta a novas oportunidades,
                     projetos e conexões na área de tecnologia.
                 </p>
@@ -533,6 +552,7 @@
                 href="https://mail.google.com/mail/?view=cm&fs=1&to=annaclaradinizc@gmail.com"
                 target="_blank"
                 class="btn btn-primary"
+                data-i18n="contact.email"
                 >
                 Enviar e-mail
                 </a>
@@ -543,7 +563,7 @@
                         LinkedIn
                     </a>
 
-                    <a href="https://wa.me/5562982583059?text=Ol%C3%A1%2C%20Anna!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank">
+                    <a href="https://wa.me/5562982583059?text=Ol%C3%A1%2C%20Anna!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" data-i18n-attr="href:contact.whatsapp">
                         WhatsApp
                     </a>
 
@@ -559,7 +579,7 @@
 
         <div class="container footer-content">
 
-            <p>
+            <p data-i18n-html="footer.credit">
                 Desenvolvido por <span>Anna Clara Diniz Caetano</span>
             </p>
 
